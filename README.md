@@ -137,7 +137,7 @@ ionic serve
 ```
 La aplicación estará disponible en:
 
-`http://localhost:4200`
+`http://localhost:8100`
 
 También puedes utilizar el script de inicio configurado en `package.json`:
 
